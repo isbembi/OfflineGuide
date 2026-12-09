@@ -19,6 +19,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "django.contrib.gis",
     "rest_framework",
+    "guide",
 ]
 
 MIDDLEWARE = [
@@ -67,3 +68,5 @@ USE_TZ = True
 STATIC_URL = "static/"
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+# OpenStreetMap tiles in the admin map require the Referer header
+SECURE_REFERRER_POLICY = "strict-origin-when-cross-origin"
